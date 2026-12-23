@@ -13,6 +13,7 @@
       url = "git+https://git.sr.ht/~rycee/nmd";
       flake = false;
     };
+    flake-compat.url = "github:ElvishJerricco/flake-compat/add-overrideInputs";
   };
 
   outputs =
